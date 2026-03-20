@@ -1,0 +1,10 @@
+coins:
+  - bitcoin
+  - ethereum
+  - solana
+  - cardano
+currency: "usd"
+interval_seconds: 300
+sheet_name: "Crypto Price Log"
+credentials_file: "credentials.json"
+log_file: "price_logger.log"
