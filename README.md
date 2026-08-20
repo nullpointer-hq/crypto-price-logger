@@ -56,4 +56,4 @@ For a server, `screen` or `tmux` keeps the process alive after disconnecting. A 
 
 ---
 
-Built by [NullPointer](https://nullpointer-consulting.netlify.app) · hire.nullpointer@proton.me
+Built by NullPointer · hire.nullpointer@proton.me
